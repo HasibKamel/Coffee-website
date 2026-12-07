@@ -1,0 +1,2038 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    scroll-behavior: smooth;
+}
+
+/* Hero Section Style Starts */
+.Hero{
+    width: 100%;
+    height: 100vh;
+    background: url(../Images/Hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    position: relative;
+    font-family: cursive;  
+}
+
+.Hero::before{
+    width: 100%;
+    height: 100vh;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 7;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.humberger{
+    display: none;
+}
+
+aside{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    color: black;
+    z-index: 98989;
+    display:none;
+}
+
+.title{
+    font-size: 3rem;
+    color: white;
+    padding-left: 30px;
+    z-index: 19;
+    font-weight: bold;
+}
+
+nav{
+    z-index: 19;
+}
+
+nav ul{
+    list-style: none;
+    padding-top: 30px;
+    padding-right: 30px;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 1.3rem;
+    z-index: 19;
+}
+
+
+nav ul li a:hover{
+    color: gold;
+    transition: all ease-in-out 0.3s;
+}
+
+.Hero_title{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.Hero_title h1,span{
+    z-index: 20;
+}
+
+.Hero_title h1{
+    font-size: 5rem;
+    font-weight: bold;
+}
+
+/* Hero Section Ends Here */
+
+
+
+/* ABout Section Starts Here */
+.About_us{
+    width: 100%;
+    height: 150vh;
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.About{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.About-cards{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+.About-story,.About-image, .About-vision{
+    width: 30%;
+}
+.About-image{
+    margin-right: 50px;
+}
+
+.About-image img{
+    width: 100%;
+    height: 90%;
+}
+#back-to-top{
+    border-radius: 5px;
+    background-color: gold;
+    color: white;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    z-index: 83287238;
+    border: none;
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+/* ABout Section Ends Here */
+
+
+/* Why Choose us Starts */
+.Why{
+    width: 100%;
+    height: 150vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.why-card span{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: gold;
+    font-weight: bold;
+    font-size: 1.4rem;
+    padding-bottom: 20px;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+#card1{
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+    padding: 10px;
+}
+#card2{
+    border-right: 2px solid black;
+    padding: 10px;
+}
+#card3{
+    border-bottom: 2px solid black;
+    padding: 10px;
+}
+
+/* Why Choose us Ends */
+
+
+/* Services Start */
+.Services{
+    width: 100%;
+    height: 150vh;
+    padding-top: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+article{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+article img{
+    width: 180px;
+    height: 160px;
+    background-repeat: no-repeat;
+}
+
+article span{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+article p{
+    padding-top: 15px;
+}
+
+.icon{
+    background-color: #e6a817;
+    border-radius: 50%;
+    color: white;
+    padding: 5px;
+}
+/* Services Ends here */
+
+
+
+/* Discount starts */
+.Discount{
+    width: 100%;
+    height: 70vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    font-family:cursive;
+}
+
+.Discount::before{
+    width: 100%;
+    height: 100%;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.discount-child{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+}
+
+.discount-child h1,h2,p,input{
+    z-index: 4545;
+    font-size: larger;
+}
+
+.discount-child input[type="email"]{
+    padding: 5px 10px;
+}
+
+.discount-child input[type="submit"]{
+    background-color: goldenrod;
+    border:2px solid goldenrod;
+    padding: 5px 10px;
+    color: white;
+    font-weight: bold;
+}
+/* Discount Ends */
+
+
+/* Menu & Pricing Starts here */
+.Pricing{
+    width: 100%;
+    height: 170vh;
+    padding-top: 30px;
+}
+
+.coffee-type{
+    display: flex;
+    justify-content: space-between;
+}
+
+.types{
+    padding-top: 20px;
+    display: flex;
+}
+.types img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.types span{
+    background-color: #e6a817;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    position: relative;
+    left: -35px;
+    top: -15px;
+    padding-top: 5px;
+    color: white;
+    text-align: center;
+}
+
+.types p{
+    font-size: 16px;
+    padding-top: 35px;
+    margin-left: -20px;
+}
+/* Menu & Pricing Ends */
+
+
+/* Footer Starts */
+.footer-section{
+    width: 100%;
+    height: 60vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: white;
+}
+
+.footer-section::before{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 23;
+    content: '';
+    position: absolute;
+}
+
+footer{
+    z-index: 4343;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer div{
+    z-index: 35535;
+    padding-top: 100px;
+}
+
+footer div p{
+    font-size: 14px;
+}
+
+
+
+@media(max-width:992px){
+    /* Hero Section Style Starts */
+.Hero{
+    width: 100%;
+    height: 100vh;
+    background: url(../Images/Hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    position: relative;
+    font-family: cursive;  
+}
+
+.Hero::before{
+    width: 100%;
+    height: 100vh;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 7;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.title{
+    font-size: 2.7rem;
+    color: white;
+    padding-left: 30px;
+    z-index: 19;
+    font-weight: bold;
+}
+
+nav{
+    z-index: 19;
+}
+
+nav ul{
+    list-style: none;
+    padding-top: 30px;
+    padding-right: 30px;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 1.1rem;
+    z-index: 19;
+}
+
+
+nav ul li a:hover{
+    color: gold;
+    transition: all ease-in-out 0.3s;
+}
+
+.Hero_title{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.Hero_title h1,span{
+    z-index: 20;
+}
+
+.Hero_title h1{
+    font-size: 4.7rem;
+    font-weight: bold;
+}
+
+/* Hero Section Ends Here */
+
+
+
+/* ABout Section Starts Here */
+.About_us{
+    width: 100%;
+    height: 170vh;
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.About{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.about1{
+    font-size: 1.3rem !important;
+    color: gold;
+}
+
+.about2{
+    font-size: 3rem !important;
+    color: black;
+}
+
+.About-cards{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+.About-story,.About-image, .About-vision{
+    width: 30%;
+}
+.About-image{
+    margin-right: 50px;
+}
+
+.About-image img{
+    width: 100%;
+    height: 90%;
+}
+#back-to-top{
+    border-radius: 5px;
+    background-color: gold;
+    color: white;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    z-index: 83287238;
+    border: none;
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+/* ABout Section Ends Here */
+
+
+/* Why Choose us Starts */
+.Why{
+    width: 100%;
+    height: 220vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.why-card span{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: gold;
+    font-weight: bold;
+    font-size: 1.4rem;
+    padding-bottom: 20px;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+#card1{
+    border-right: none;
+    border-bottom: none;
+    padding: 10px;
+}
+#card2{
+    border-right: none;
+    padding: 10px;
+}
+#card3{
+    border-bottom: none;
+    padding: 10px;
+}
+
+/* Why Choose us Ends */
+
+
+/* Services Start */
+.Services{
+    width: 100%;
+    height: 250vh;
+    padding-top: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+article{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+article img{
+    width: 180px;
+    height: 160px;
+    background-repeat: no-repeat;
+}
+
+article span{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.icon{
+    background-color: #e6a817;
+    border-radius: 50%;
+    color: white;
+    padding: 5px;
+}
+/* Services Ends here */
+
+
+
+/* Discount starts */
+.Discount{
+    width: 100%;
+    height: 70vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    font-family:cursive;
+}
+
+.Discount::before{
+    width: 100%;
+    height: 100%;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.discount-child{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+}
+
+.discount-child h1,h2,p,input{
+    z-index: 4545;
+    font-size: larger;
+}
+
+.discount-child input[type="email"]{
+    padding: 5px 10px;
+}
+
+.discount-child input[type="submit"]{
+    background-color: goldenrod;
+    border:2px solid goldenrod;
+    padding: 5px 10px;
+    color: white;
+    font-weight: bold;
+}
+/* Discount Ends */
+
+
+/* Menu & Pricing Starts here */
+.Pricing{
+    width: 100%;
+    height: 190vh;
+    padding-top: 30px;
+}
+
+.coffee-type{
+    display: flex;
+    justify-content: space-between;
+}
+
+.types{
+    padding-top: 20px;
+    display: flex;
+}
+.types img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.types span{
+    background-color: #e6a817;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    position: relative;
+    left: -35px;
+    top: -15px;
+    padding-top: 5px;
+    color: white;
+    text-align: center;
+}
+
+.types p{
+    font-size: 16px;
+    padding-top: 35px;
+    margin-left: -20px;
+}
+/* Menu & Pricing Ends */
+
+
+/* Footer Starts */
+.footer-section{
+    width: 100%;
+    height: 60vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: white;
+}
+
+.footer-section::before{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 23;
+    content: '';
+    position: absolute;
+}
+
+footer{
+    z-index: 4343;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer div{
+    z-index: 35535;
+    padding-top: 100px;
+}
+
+footer div p{
+    font-size: 14px;
+}
+}
+
+@media(max-width:850px){
+.Hero{
+    width: 100%;
+    height: 100vh;
+    background: url(../Images/Hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    position: relative;
+    font-family: cursive;  
+}
+
+.Hero::before{
+    width: 100%;
+    height: 100vh;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 7;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.title{
+    font-size: 2.1rem;
+    color: white;
+    padding-left: 30px;
+    z-index: 19;
+    font-weight: bold;
+    padding-top: 10px !important;
+}
+
+nav{
+    z-index: 19;
+}
+
+nav ul{
+    list-style: none;
+    padding-top: 30px;
+    padding-right: 30px;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 1rem;
+    z-index: 19;
+}
+
+
+nav ul li a:hover{
+    color: gold;
+    transition: all ease-in-out 0.3s;
+}
+
+.Hero_title{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.Hero_title h1,span{
+    z-index: 20;
+}
+
+.Hero_title h1{
+    font-size: 4.7rem;
+    font-weight: bold;
+}
+
+/* Hero Section Ends Here */
+
+}
+
+@media(max-width:768px){
+    /* Hero Section Style Starts */
+.Hero{
+    width: 100%;
+    height: 100vh !important;
+    background: url(../Images/Hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    position: relative;
+    font-family: cursive;  
+}
+
+.Hero::before{
+    width: 100%;
+    height: 100vh !important;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 7;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.title{
+    font-size: 2rem !important;
+    color: white;
+    padding-left: 30px;
+    z-index: 19;
+    font-weight: bold;
+    padding-top: 10px !important;
+}
+
+nav{
+    z-index: 19;
+}
+
+nav ul{
+    list-style: none;
+    padding-top: 30px;
+    padding-right: 30px;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 0.9rem;
+    z-index: 19;
+}
+
+
+nav ul li a:hover{
+    color: gold;
+    transition: all ease-in-out 0.3s;
+}
+
+.Hero_title{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.Hero_title h1,span{
+    z-index: 20;
+}
+
+.Hero_title .hero1{
+    font-size: 2rem !important;
+}
+.Hero_title .hero2{
+    font-size: 1.2rem !important;
+}
+
+.Hero_title h1{
+    font-size: 3rem !important;
+    font-weight: bold;
+}
+
+/* Hero Section Ends Here */
+
+
+
+/* ABout Section Starts Here */
+.About_us{
+    width: 100%;
+    height: 250vh;
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 20px;
+}
+
+.About{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.about1{
+    font-size: 1.3rem !important;
+    color: gold;
+}
+
+.about2{
+    font-size: 3rem !important;
+    color: black;
+}
+
+.About-cards{
+    display: inline-block;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+.About-story,.About-image ,.About-vision{
+    width: 100% !important; 
+}
+.About-image{
+    margin-right: 50px;
+}
+
+.About-image img{
+    margin-left: 100px;
+    width: 60%;
+    height: 500px !important;
+    display: block !important;
+}
+#back-to-top{
+    border-radius: 5px;
+    background-color: gold;
+    color: white;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    z-index: 83287238;
+    border: none;
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+/* ABout Section Ends Here */
+
+
+/* Why Choose us Starts */
+.Why{
+    width: 100%;
+    height: 250vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.why-card{
+    display: flex !important;
+    justify-content: space-between !important;
+    border-bottom: 2px solid black;
+}
+
+.why-card span{
+    display: flex;
+    justify-content: space-between !important;
+    text-align: center;
+    align-items: center;
+    color: gold;
+    font-weight: bold;
+    font-size: 1rem;
+    padding-bottom: 20px;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+.why-card p{
+    padding-top: 30px;
+}
+
+#card1{
+    border-right: none;
+    border-bottom: none;
+    padding: 10px;
+}
+#card2{
+    border-right: none;
+    padding: 10px;
+}
+#card3{
+    border-bottom: none;
+    padding: 10px;
+}
+
+/* Why Choose us Ends */
+
+
+/* Services Start */
+.Services{
+    width: 100%;
+    height: 250vh;
+    padding-top: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+article{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+article img{
+    width: 180px;
+    height: 160px;
+    background-repeat: no-repeat;
+}
+
+article span{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.icon{
+    background-color: #e6a817;
+    border-radius: 50%;
+    color: white;
+    padding: 5px;
+}
+/* Services Ends here */
+
+
+
+/* Discount starts */
+.Discount{
+    width: 100%;
+    height: 70vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    font-family:cursive;
+}
+
+.Discount::before{
+    width: 100%;
+    height: 100%;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.discount-child{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+}
+
+.discount-child h1,h2,p,input{
+    z-index: 4545;
+    font-size: larger;
+}
+
+.discount-child input[type="email"]{
+    padding: 5px 10px;
+}
+
+.discount-child input[type="submit"]{
+    background-color: goldenrod;
+    border:2px solid goldenrod;
+    padding: 5px 10px;
+    color: white;
+    font-weight: bold;
+}
+/* Discount Ends */
+
+
+/* Menu & Pricing Starts here */
+.Pricing{
+    width: 100%;
+    height: 290vh;
+    padding-top: 30px;
+}
+
+.coffee-type{
+    display: block;
+    justify-content: space-between;
+}
+
+.types{
+    padding-top: 20px;
+    display: flex;
+}
+.types img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.types span{
+    background-color: #e6a817;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    position: relative;
+    left: -35px;
+    top: -15px;
+    padding-top: 5px;
+    color: white;
+    text-align: center;
+}
+
+.types p{
+    font-size: 16px;
+    padding-top: 35px;
+    margin-left: -20px;
+}
+/* Menu & Pricing Ends */
+
+
+/* Footer Starts */
+.footer-section{
+    width: 100%;
+    height: 60vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: white;
+}
+
+.footer-section::before{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 23;
+    content: '';
+    position: absolute;
+}
+
+footer{
+    z-index: 4343;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer div{
+    z-index: 35535;
+    padding-top: 100px;
+}
+
+footer div p{
+    font-size: 14px;
+}
+footer div h2{
+    font-size: 1.1rem;
+}
+}
+
+@media(max-width:730px){
+body .menu-open{
+    overflow: hidden;
+}
+    /* Hero Section Style Starts */
+.Hero{
+    width: 100%;
+    height: 100vh !important;
+    background: url(../Images/Hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    position: relative;
+    font-family: cursive;  
+}
+
+.Hero::before{
+    width: 100%;
+    height: 100vh !important;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 7;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.humberger{
+    display: block;
+    position: relative;
+    top: 20px;
+    right: 0px;
+    z-index: 544545;
+    cursor: pointer;
+}
+
+.cross{
+    /* visibility: hidden; */
+    position: relative;
+    top: -40px;
+    z-index: 544545;
+    cursor: pointer;
+    float: right;
+}
+
+aside{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(254, 254, 254, 0.9);
+    color: black;
+    z-index: 98989;
+    display:block;
+    position: absolute;
+    top: 0px;
+    transform: translateX(-710px);
+}
+
+aside h2{
+    padding-left: 40px;
+    padding-top: 16px;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+aside ul,ol{
+    list-style-type: none;
+}
+
+aside ul li {
+    padding-top: 30px;
+}
+
+aside ol{
+    padding-top: 50px;
+}
+
+aside ol li{
+    padding-top: 20px;
+}
+
+aside ul li a{
+    text-decoration: none;
+    font-family: cursive;
+    color: rgb(32, 32, 32);
+}
+
+.title{
+    font-size: 1.7rem !important;
+    color:white;
+    padding-left: 30px;
+    z-index: 19;
+    font-weight: bold;
+    padding-top: 10px !important;
+}
+
+nav{
+    z-index: 19;
+}
+
+nav ul{
+    list-style: none;
+    padding-top: 30px;
+    padding-right: 30px;
+    display: none;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 0.7rem;
+    z-index: 19;
+}
+
+
+nav ul li a:hover{
+    color: gold;
+    transition: all ease-in-out 0.3s;
+}
+
+.Hero_title{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.Hero_title h1,span{
+    z-index: 20;
+}
+
+.Hero_title .hero1{
+    font-size: 2rem !important;
+}
+.Hero_title .hero2{
+    font-size: 1.2rem !important;
+}
+
+.Hero_title h1{
+    font-size: 3rem !important;
+    font-weight: bold;
+}
+
+/* Hero Section Ends Here */
+
+
+
+/* ABout Section Starts Here */
+.About_us{
+    width: 100%;
+    height: 250vh;
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 20px;
+}
+
+.About{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.about1{
+    font-size: 1.3rem !important;
+    color: gold;
+}
+
+.about2{
+    font-size: 3rem !important;
+    color: black;
+}
+
+.About-cards{
+    display: inline-block;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+.About-story,.About-image ,.About-vision{
+    width: 100% !important; 
+}
+.About-image{
+    margin-right: 50px;
+}
+
+.About-image img{
+    margin-left: 100px;
+    width: 60%;
+    height: 500px !important;
+    display: block !important;
+}
+#back-to-top{
+    border-radius: 5px;
+    background-color: gold;
+    color: white;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    z-index: 83287238;
+    border: none;
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+/* ABout Section Ends Here */
+
+
+/* Why Choose us Starts */
+.Why{
+    width: 100%;
+    height: 250vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.why-card{
+    display: flex !important;
+    justify-content: space-between !important;
+    border-bottom: 2px solid black;
+}
+
+.why-card span{
+    display: flex;
+    justify-content: space-between !important;
+    text-align: center;
+    align-items: center;
+    color: gold;
+    font-weight: bold;
+    font-size: 1rem;
+    padding-bottom: 20px;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+.why-card p{
+    padding-top: 30px;
+}
+
+#card1{
+    border-right: none;
+    border-bottom: none;
+    padding: 10px;
+}
+#card2{
+    border-right: none;
+    padding: 10px;
+}
+#card3{
+    border-bottom: none;
+    padding: 10px;
+}
+
+/* Why Choose us Ends */
+
+
+/* Services Start */
+.Services{
+    width: 100%;
+    height: 250vh;
+    padding-top: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+article{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+article img{
+    width: 180px;
+    height: 160px;
+    background-repeat: no-repeat;
+}
+
+article span{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.icon{
+    background-color: #e6a817;
+    border-radius: 50%;
+    color: white;
+    padding: 5px;
+}
+/* Services Ends here */
+
+
+
+/* Discount starts */
+.Discount{
+    width: 100%;
+    height: 70vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    font-family:cursive;
+}
+
+.Discount::before{
+    width: 100%;
+    height: 100%;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.discount-child{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+}
+
+.discount-child h1,h2,p,input{
+    z-index: 4545;
+    font-size: larger;
+}
+
+.discount-child input[type="email"]{
+    padding: 5px 10px;
+}
+
+.discount-child input[type="submit"]{
+    background-color: goldenrod;
+    border:2px solid goldenrod;
+    padding: 5px 10px;
+    color: white;
+    font-weight: bold;
+}
+/* Discount Ends */
+
+
+/* Menu & Pricing Starts here */
+.Pricing{
+    width: 100%;
+    height: 290vh;
+    padding-top: 30px;
+}
+
+.coffee-type{
+    display: block;
+    justify-content: space-between;
+}
+
+.types{
+    padding-top: 20px;
+    display: flex;
+}
+.types img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.types span{
+    background-color: #e6a817;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    position: relative;
+    left: -35px;
+    top: -15px;
+    padding-top: 5px;
+    color: white;
+    text-align: center;
+}
+
+.types p{
+    font-size: 16px;
+    padding-top: 35px;
+    margin-left: -20px;
+}
+/* Menu & Pricing Ends */
+
+
+/* Footer Starts */
+.footer-section{
+    width: 100%;
+    height: 60vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: white;
+}
+
+.footer-section::before{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 23;
+    content: '';
+    position: absolute;
+}
+
+footer{
+    z-index: 4343;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer div{
+    z-index: 35535;
+    padding-top: 100px;
+}
+
+footer div p{
+    font-size: 14px;
+}
+footer div h2{
+    font-size: 1.1rem;
+}
+}
+
+@media(max-width:576px){
+        /* Hero Section Style Starts */
+.Hero{
+    width: 100%;
+    height: 100vh !important;
+    background: url(../Images/Hero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; 
+    position: relative;
+    font-family: cursive;  
+}
+
+.Hero::before{
+    width: 100%;
+    height: 100vh !important;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 7;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.humberger{
+    display: block;
+    position: relative;
+    top: 20px;
+    right: 0px;
+    z-index: 544545;
+    cursor: pointer;
+}
+
+.cross{
+    /* visibility: hidden; */
+    position: relative;
+    top: -40px;
+    z-index: 544545;
+    cursor: pointer;
+    float: right;
+}
+
+aside{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(254, 254, 254, 0.9);
+    color: black;
+    z-index: 98989;
+    display:block;
+    position: absolute;
+    top: 0px;
+    transform: translateX(-710px);
+}
+
+aside h2{
+    padding-left: 40px;
+    padding-top: 16px;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+aside ul,ol{
+    list-style-type: none;
+}
+
+aside ul li {
+    padding-top: 30px;
+}
+
+aside ol{
+    padding-top: 50px;
+}
+
+aside ol li{
+    padding-top: 20px;
+}
+
+aside ul li a{
+    text-decoration: none;
+    font-family: cursive;
+    color: rgb(32, 32, 32);
+}
+
+.title{
+    font-size: 1.7rem !important;
+    color:white;
+    padding-left: 30px;
+    z-index: 19;
+    font-weight: bold;
+    padding-top: 10px !important;
+}
+
+nav{
+    z-index: 19;
+}
+
+nav ul{
+    list-style: none;
+    padding-top: 30px;
+    padding-right: 30px;
+    display: none;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 0.7rem;
+    z-index: 19;
+}
+
+
+nav ul li a:hover{
+    color: gold;
+    transition: all ease-in-out 0.3s;
+}
+
+.Hero_title{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.Hero_title h1,span{
+    z-index: 20;
+}
+
+.Hero_title .hero1{
+    font-size: 2rem !important;
+}
+.Hero_title .hero2{
+    font-size: 1.2rem !important;
+}
+
+.Hero_title h1{
+    font-size: 3rem !important;
+    font-weight: bold;
+}
+
+/* Hero Section Ends Here */
+
+
+
+/* ABout Section Starts Here */
+.About_us{
+    width: 100%;
+    height: 250vh;
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 20px;
+}
+
+.About{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.about1{
+    font-size: 1.1rem !important;
+    color: gold;
+}
+
+.about2{
+    font-size: 2.5rem !important;
+    color: black;
+    font-family: cursive !important;
+}
+
+.About-cards{
+    display: inline-block;
+    justify-content: space-between;
+    padding-top: 100px;
+}
+.About-story,.About-image ,.About-vision{
+    width: 100% !important; 
+}
+.About-image{
+    margin-right: 50px;
+}
+
+.About-image img{
+    margin-left: 100px;
+    width: 60%;
+    height: 500px !important;
+    display: block !important;
+}
+.About-cards p{
+    font-size: 16px;
+}
+
+#back-to-top{
+    border-radius: 5px;
+    background-color: gold;
+    color: white;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    z-index: 83287238;
+    border: none;
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+/* ABout Section Ends Here */
+
+
+/* Why Choose us Starts */
+.Why{
+    width: 100%;
+    height: 290vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.why-card{
+    display: flex !important;
+    justify-content: space-between !important;
+    border-bottom: none;
+}
+
+.why-card span{
+    display: flex;
+    justify-content: space-between !important;
+    text-align: center;
+    align-items: center;
+    color: gold;
+    font-weight: bold;
+    font-size: 1rem;
+    padding-bottom: 20px;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+
+.why-card p{
+    padding-top: 30px;
+}
+
+#card1{
+    border-right: none;
+    border-bottom: none;
+    padding: 10px;
+}
+#card2{
+    border-right: none;
+    padding: 10px;
+}
+#card3{
+    border-bottom: none;
+    padding: 10px;
+}
+
+/* Why Choose us Ends */
+
+
+/* Services Start */
+.Services{
+    width: 100%;
+    height: 250vh;
+    padding-top: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+article{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+article img{
+    width: 180px;
+    height: 160px;
+    background-repeat: no-repeat;
+}
+
+article span{
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+article p{
+    font-size: 16px;
+    padding-top: 10px;
+}
+
+.icon{
+    background-color: #e6a817;
+    border-radius: 50%;
+    color: white;
+    padding: 5px;
+}
+/* Services Ends here */
+
+
+
+/* Discount starts */
+.Discount{
+    width: 100%;
+    height: 70vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    font-family:cursive;
+}
+
+.Discount::before{
+    width: 100%;
+    height: 100%;
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.discount-child{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    color: white;
+    padding-top: 100px;
+}
+
+.discount-child h1,h2,p,input{
+    z-index: 4545;
+    font-size: larger;
+}
+
+.discount-child input[type="email"]{
+    padding: 5px 10px;
+}
+
+.discount-child input[type="submit"]{
+    background-color: goldenrod;
+    border:2px solid goldenrod;
+    padding: 5px 10px;
+    color: white;
+    font-weight: bold;
+}
+/* Discount Ends */
+
+
+/* Menu & Pricing Starts here */
+.Pricing{
+    width: 100%;
+    height: 290vh;
+    padding-top: 30px;
+}
+
+.coffee-type{
+    display: block;
+    justify-content: space-between;
+}
+
+.types{
+    padding-top: 20px;
+    display: flex;
+}
+.types img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.types span{
+    background-color: #e6a817;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    position: relative;
+    left: -35px;
+    top: -15px;
+    padding-top: 5px;
+    color: white;
+    text-align: center;
+}
+
+.types p{
+    font-size: 16px;
+    padding-top: 35px;
+    margin-left: -20px;
+}
+/* Menu & Pricing Ends */
+
+
+/* Footer Starts */
+.footer-section{
+    width: 100%;
+    height: 60vh;
+    background: url(../Images/coffee2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: white;
+}
+
+.footer-section::before{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    z-index: 23;
+    content: '';
+    position: absolute;
+}
+
+footer{
+    z-index: 4343;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer div{
+    z-index: 35535;
+    padding-top: 100px;
+}
+
+footer div p{
+    font-size: 14px;
+}
+footer div h2{
+    font-size: 1.1rem;
+}
+}
